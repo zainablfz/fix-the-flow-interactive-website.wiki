@@ -8,7 +8,9 @@ En tijdens deze sprint wordt de volgende user story gehanteerd:
 
 `Als buurtbewoner van Amsterdam West wil ik gemakkelijk buurtinitiatieven zoeken waar ik geïnteresseerd in ben door te zoeken en filteren`
 
+## Wireflow
 
+Om deze interactie van het filtersysteem bij de buurtinitatieven goed weer te geven, is er een wireflow gemaakt om te laten zien welke stappen de gebruiker doorloopt om dit te kunnen gebruiken
 
 # Feedback vorige sprint
 
