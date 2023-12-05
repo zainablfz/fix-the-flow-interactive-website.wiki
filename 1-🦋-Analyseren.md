@@ -2,7 +2,7 @@
 
 Tijdens dit project wordt er gefocust op de doelgroep: `De buurtbewoners van Amsterdam West`. 
 
-Doordat er momenteel al veel buurtinitiatieven aangeboden worden en dit nog veel meer gaan worden omdat organisaties en particulieren iets kunnen toevoegen, kan het nogal lang duren voordat een gebruiker iets vindt wat hun interesseert. Hierdoor heb ik ervoor gekozen om een filtersysteem en zoekoptie te maken op deze pagina. Hierbij kan je denken aan filteren op basis van datum, categorie, naam. 
+Doordat er momenteel al veel buurtinitiatieven aangeboden worden en dit nog veel meer gaan worden omdat organisaties en particulieren iets kunnen toevoegen, kan het nogal lang duren voordat een gebruiker iets vindt wat hun interesseert. Hierdoor heb ik ervoor gekozen om een filtersysteem en zoekoptie te maken op deze pagina. Hierbij kan je denken aan filteren op basis van datum, categorie, naam en sorteren op poulariteit, meest recente, etc. 
 
 En tijdens deze sprint wordt de volgende user story gehanteerd: 
 
