@@ -122,6 +122,7 @@ Daarna heb ik voor dit stukje code de filterbuttons een functie gegeven voor wan
 ```
 > Dit selecteert alle filterknoppen en voegt een event listener toe aan elk van hen en reageert op een klikgebeurtenis op de filterknop. 
 
+***
 
 Hieronder staat een stukje code wat bepaalt welke categorie is geselecteerd op basis van de klassen van de geklikte knop. Als de knop de class 'alles' heeft, wordt 'alles' als categorie ingesteld. Zo niet, dan wordt de eerste klasse van de geklikte knop gebruikt als categorie.
 
@@ -134,6 +135,8 @@ if (this.classList.contains('alles')) {
   categorie = this.classList[0];
 }
  ```
+
+***
 
 Tot slot geldt voor dit stukje code dat het reageert op gebruikersinteractie met filterknoppen. Het heeft als doel om de weergave van kaarten op een webpagina te beheren op basis van de geselecteerde categorieën. Het vergelijkt de categorie van elke kaart met de geselecteerde categorie. Als de geselecteerde categorie 'alles' is of overeenkomt met de categorie van de kaart, wordt de kaart weergegeven `(display: block)`. Zo niet, dan wordt de kaart verborgen `(display: none)`.
 ``` JavaScript
