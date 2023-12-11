@@ -135,6 +135,18 @@ if (this.classList.contains('alles')) {
 }
  ```
 
+Tot slot geldt voor dit stukje code dat het reageert op gebruikersinteractie met filterknoppen. Het heeft als doel om de weergave van kaarten op een webpagina te beheren op basis van de geselecteerde categorieën. Het vergelijkt de categorie van elke kaart met de geselecteerde categorie. Als de geselecteerde categorie 'alles' is of overeenkomt met de categorie van de kaart, wordt de kaart weergegeven `(display: block)`. Zo niet, dan wordt de kaart verborgen `(display: none)`.
+``` JavaScript
+ cards.forEach(card => {
+        const cardCategorie = card.getAttribute('data-categorie');
+        if (categorie === 'alles' || categorie === cardCategorie) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+
+```
+
 ### Resultaat
 
 Hier is het resultaat van de JS code die ik heb geschreven. (PSA: heb de kaarten nog geen styling gegeven, want had volledig gefocust op de JavaScript code 😵‍💫).
