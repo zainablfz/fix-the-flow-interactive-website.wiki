@@ -77,3 +77,78 @@ element.classList.toggle("yay");
 
 # Bouwfase
  
+In mijn project heb ik een buurtinitiatievenpagina gemaakt. Om het zo overzichtelijk mogelijk te houden voor de gebruiker en dat zij snel kunnen vinden wat bij hun interesses past, heb ik een filtersysteem proberen te maken op basis van categorieën. In dit geval is het cultuur en sport. Dit is de gehele Javascript code die ik heb gemaakt:
+``` JavaScript
+  const filterButtons = document.querySelectorAll('.filters button');
+  const cards = document.querySelectorAll('.card');
+
+  filterButtons.forEach(button => {
+    button.addEventListener('click', function() {
+      let categorie;
+      if (this.classList.contains('alles')) {
+        categorie = 'alles';
+      } else {
+        categorie = this.classList[0];
+      }
+
+      cards.forEach(card => {
+        const cardCategorie = card.getAttribute('data-categorie');
+        if (categorie === 'alles' || categorie === cardCategorie) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  });
+```
+De eerste stap is het selecteren van het element, ik heb dit zo gedaan: 
+
+``` JavaScript
+  const filterButtons = document.querySelectorAll('.filters button');
+  const cards = document.querySelectorAll('.card');
+
+```
+
+Hier heb ik alle classes met .filters button geselecteerd en een variabel gegeven met de naam `filterButtons`. Hetzelfde met de alle classes met .card en hiervan een variabel van gemaakt met de naam `cards`. 
+
+***
+
+Daarna heb ik voor dit stukje code de filterbuttons een functie gegeven voor wanneer er wordt geklikt. Vervolgens de geselecteerde categorie te bepalen op basis van de klassen van de geklikte knop. 
+
+``` JavaScript
+  filterButtons.forEach(button => {
+    button.addEventListener('click', function()
+```
+> Dit selecteert alle filterknoppen en voegt een event listener toe aan elk van hen en reageert op een klikgebeurtenis op de filterknop. 
+
+
+Hieronder staat een stukje code wat bepaalt welke categorie is geselecteerd op basis van de klassen van de geklikte knop. Als de knop de class 'alles' heeft, wordt 'alles' als categorie ingesteld. Zo niet, dan wordt de eerste klasse van de geklikte knop gebruikt als categorie.
+
+``` JavaScript
+
+let categorie;
+if (this.classList.contains('alles')) {
+  categorie = 'alles';
+} else {
+  categorie = this.classList[0];
+}
+ ```
+
+### Resultaat
+
+Hier is het resultaat van de JS code die ik heb geschreven. (PSA: heb de kaarten nog geen styling gegeven, want had volledig gefocust op de JavaScript code 😵‍💫).
+
+<img width="900" alt="Scherm­afbeelding 2023-12-11 om 02 22 56" src="https://github.com/zainablfz/fix-the-flow-interactive-website/assets/144009548/59990330-ffc1-46ff-b4f0-5f021a329681">
+
+<img width="900" alt="Scherm­afbeelding 2023-12-11 om 02 23 27" src="https://github.com/zainablfz/fix-the-flow-interactive-website/assets/144009548/b778fd33-3fe6-460f-a8ea-75e1f8a24eee">
+
+
+
+
+
+
+
+
+
+
