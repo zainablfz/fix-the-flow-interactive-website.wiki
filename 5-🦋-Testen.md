@@ -7,6 +7,15 @@
 Je bent als buurtbewoner van Amsterdam West benieuwd wat er allemaal te doen is in de buurt en komt om de website om de lijst van de buurtinitiatieven te bekijken. Echter is de lijst best lang en wil je graag op categorieën filteren zodat je gemakkelijk en snel de bu
 
 **Resultaten van user tests**
-Gebruiker: Duidelijke navigatie naar buurt event pagina vanuit de home pagina, beschrijving voor context duidelijk, interactie om events te categoriseren ook duidelijk. Ik weet waar ik me bevindt op de pagina en dat het mogelijk is om een overzicht te zien van buurt evenementen en deze ook te kunnen categoriseren op bepaalde categorieen als bvb cultuur.
--Feedback, als je je bevindt op een overzicht misschien nog een label aan de bovenkant zodat je zeker weet dat je je bvb bevindt op de categorie cultuur en niet alleen door op de button te drukken.
--Button interactie, maak duidelijker dat je op een button hebt gedrukt, hover of animatie en om het bovenste probleem op te lossen kan je mogelijk ook de gehele button een vaste kleur geven als je je bevindt op dat overzicht.
+
+**Tester 1**: Duidelijke navigatie naar buurt event pagina vanuit de home pagina, beschrijving voor context duidelijk, interactie om events te categoriseren ook duidelijk. Ik weet waar ik me bevindt op de pagina en dat het mogelijk is om een overzicht te zien van buurt evenementen en deze ook te kunnen categoriseren op bepaalde categorieen als bvb cultuur.
+* Feedback, als je je bevindt op een overzicht misschien nog een label aan de bovenkant zodat je zeker weet dat je je bvb bevindt op de categorie cultuur en niet alleen door op de button te drukken.
+* Button interactie, maak duidelijker dat je op een button hebt gedrukt, hover of animatie en om het bovenste probleem op te lossen kan je mogelijk ook de gehele button een vaste kleur geven als je je bevindt op dat overzicht.
+
+**Tester 2**: Duidelijke interactie, filters waren makkelijk te gebruiken en overzichtelijk. 
+* Feedback: height weghalen bij de main tijdens het filteren, zodat de gefilterde buurtinitatieven bovenaan komen
+
+**Tester 3**: 
+
+
+
