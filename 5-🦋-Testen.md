@@ -4,7 +4,7 @@
  - De gebruiker moet gemakkelijk buurtinitiatieven kunnen filteren die passen bij hun interesses
 
 **Verander de taken in scenario's**
-Je bent als buurtbewoner van Amsterdam West benieuwd wat er allemaal te doen is in de buurt en komt om de website om de lijst van de buurtinitiatieven te bekijken. Echter is de lijst best lang en wil je graag op categorieën filteren zodat je gemakkelijk en snel de bu
+Je bent als buurtbewoner van Amsterdam West benieuwd wat er allemaal te doen is in de buurt en komt om de website om de lijst van de buurtinitiatieven te bekijken. Echter is de lijst best lang en wil je graag op categorieën filteren zodat je gemakkelijk en snel de buurtinitiatieven kan vinden.
 
 **Resultaten van user tests + zero state tests**
 
