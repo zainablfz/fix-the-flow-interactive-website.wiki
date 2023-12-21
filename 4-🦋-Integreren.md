@@ -1,1 +1,1 @@
-De website staat live op Github
+De website is up-to-date en staat live op Github.
