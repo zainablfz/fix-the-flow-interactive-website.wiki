@@ -1,3 +1,6 @@
+Hieronder heb ik beschreven hoe ik JS heb aangepakt en vervolgens uitgelegd wat ik in de bouwfase heb gecodeerd. Ook heb ik de code conventies en de custom properties toegevoegd die ik heb gebruikt. 
+
+
 
 # JavaScript Introductie
 Na het verkennen van HTML en CSS, alhoewel er nog veel te leren valt, maak ik nu kennis met de basisprincipe JavaScript. Hierbij ga ik ontdekken hoe JavaScript de functionaliteit van een website kan verbeteren en interactie met de gebruiker mogelijk maakt. Tijdens deze sprint is het belangrijk om deze 3 termen te kennen: `Queryselectors`, `Classlist` & `AddEventListener`. Hierbij hebben we een aantal bronnen gekregen om kennis op te doen. Ik heb gekozen om de video te bekijken van CSS-Tricks, want zo kan ik het beter begrijpen. Hieronder staan mijn aantekeningen van de video en uiteindelijk de opgedane kennis toe te passen in mijn eigen project. 
