@@ -11,6 +11,6 @@ Tijdens de presentatie had ik eerst de homepagina laten zien die ik de vorige sp
 
 ## Persoonlijke feedback
 
-* Goede en aantrekkelijke homepagina, alleen wat meer/duidelijkere informatie wat er nou te doen is op de website. 
+* Goede en aantrekkelijke homepagina, alleen wat meer/duidelijkere informatie van wat er nou te doen is op de website. 
 * Op de buurtinitiatievenpagina staat er 'buurtevents', alleen zijn het niet alleen buurtevenementen, dus dit kan je een andere benaming geven.
 
