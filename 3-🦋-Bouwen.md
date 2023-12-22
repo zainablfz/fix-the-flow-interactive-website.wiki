@@ -155,12 +155,13 @@ Tot slot geldt voor dit stukje code dat het reageert op gebruikersinteractie met
 
 ### Resultaat
 
-Hier is het resultaat van de JS code die ik heb geschreven. (PSA: heb de kaarten nog geen styling gegeven, want had volledig gefocust op de JavaScript code 😵‍💫).
+Hier is het resultaat van de JS code die ik heb geschreven. De interactie werkt dat als je op een categorie klikt de resultaten tonen, in dit geval de buurtinitiatieven van dezelfde categorie. 
 
 <img width="900" alt="Scherm­afbeelding 2023-12-11 om 02 22 56" src="https://github.com/zainablfz/fix-the-flow-interactive-website/assets/144009548/59990330-ffc1-46ff-b4f0-5f021a329681">
 
 <img width="900" alt="Scherm­afbeelding 2023-12-11 om 02 23 27" src="https://github.com/zainablfz/fix-the-flow-interactive-website/assets/144009548/b778fd33-3fe6-460f-a8ea-75e1f8a24eee">
 
+(PSA: heb de kaarten nog geen styling gegeven, want had volledig gefocust op de JavaScript code 😵‍💫).
 
 
 
