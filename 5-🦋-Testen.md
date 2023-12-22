@@ -1,3 +1,9 @@
+# Code/Design Review
+
+Ik heb een design review gekregen op mijn wireflow, hierbij was de feedback dat ik een duidelijke beschrijving had bij elke state en een duidelijke interactie. Als verbeterpunt kreeg ik om een titel boven de wireflow te zetten, zodat de lezer gelijk ziet waar de wireflow over gaat. 
+
+
+
 # Testplan
 
 **Maak een lijst met taken die je wilt testen**
